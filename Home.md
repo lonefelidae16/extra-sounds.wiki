@@ -12,6 +12,14 @@ Let’s get started to build ExtraSounds and SoundCategories on your own.
 
 ExtraSounds has dependencies of [ARRP](https://github.com/Devan-Kerman/ARRP) and SoundCategories. Paying close attention to these two dependencies is the shortcut to a successful build.
 
+---/---/---/---/---/---/---/---/---/---/---/---
+
+**NEW!**
+
+ExtraSounds now includes SoundCategories using git-submodule feature. If your clone made conflicts, please remove the whole project directory and clone this repository again.
+
+---/---/---/---/---/---/---/---/---/---/---/---
+
 # Environments and Requirements
 
 Don’t have JDK? Please prepare before trying to build.
@@ -44,23 +52,30 @@ This is an example.
 
 # Build SoundCategories project
 
+No longer required :)
+
+# Build ExtraSounds project
+
 Get the source code.
 
 ```sh
 > cd
-> git clone https://github.com/lonefelidae16/sound-categories
+> git clone --recursive https://github.com/lonefelidae16/extra-sounds
 ```
 
 Or access your existing clone, and sync it with the remote.
 
 ```sh
-> git pull origin dev
+> git fetch
+> git merge origin/dev
+> git submodule sync
+> git submodule udpate
 ```
 
-If you have an IDE that supports the Gradle build toolchain, such as IntelliJ IDEA, open the cloned directory and run build. Otherwise, run the command:
+Let’s build. If you have an IDE that supports the Gradle build toolchain, such as IntelliJ IDEA, open the cloned directory and run build. Otherwise, run the command:
 
 ```sh
-> cd sound-categories
+> cd extra-sounds
 > ./gradlew build  # for Linux
 > gradlew build  # for Windows
 ```
@@ -69,60 +84,11 @@ If you are trying to build for the first time, this may take several minutes.
 
 > BUILD SUCCESSFUL
 
-This green message appears and you can now obtain the artifact, located at `build/libs/soundcategories-[version]+[MCversion].jar`. Please remember the `[version]` and `[MCversion]`. This is used to build for ExtraSounds project.
-
-# Build ExtraSounds project
-
-Get the source code.
-
-```sh
-> cd
-> git clone https://github.com/lonefelidae16/extra-sounds
-```
-
-Or access your existing clone, and sync it with the remote.
-
-```sh
-> git pull origin dev
-```
-
-Before the build, you must to edit the `build.gradle`.
-
-```groovy
-    // TODO: set the correct version of SoundCategories
-    modImplementation include("dev.stashy:sound-categories:${project.soundcategories_version}")
-```
-
-Change this line like below:
-
-```diff
--   modImplementation include("dev.stashy:sound-categories:${project.soundcategories_version}")
-+   modImplementation files("run/soundcategories-1.2.4+1.19.4.jar")
-```
-
-Then place the `soundcategories-**.jar` into ExtraSounds’ `run/` directory. If the directory doesn’t exist, create it.
-
-```
-extra-sounds/
- \- run/
-     \- soundcategories-[version]+[MCversion].jar
-```
-
-Let’s build. You can also use the IDE.
-
-```sh
-> cd extra-sounds
-> ./gradlew build  # for Linux
-> gradlew build  # for Windows
-```
-
-> BUILD SUCCESSFUL
-
 This green message appears and you can now obtain the artifact, located at `build/libs/extrasounds-[version]+[MCversion].jar`.
 
-Place these two jars, `soundcategories-**.jar` and `extrasounds-**.jar`, into `mods/` directory of your Minecraft game directory.
+Place this into `mods/` directory of your Minecraft game directory.
 
-Yes, ready to launch. Have fun!
+Yes, that’s all and ready to launch. Have fun!
 
 # Common errors
 
@@ -139,9 +105,11 @@ This appears if the Java version is too high for the Gradle compatible version. 
 
 ----
 
-> &gt; Failed to get file hash of .../extra-sounds/run/soundcategories-**.jar
+> (FabricLoader) Incompatible mod set!<br>
+> Unmet dependency listing:<br>
+> &dash; Mod 'ExtraSounds' (extrasounds) 2.3.1+1.19.4 requires any version of soundcategories, which is missing!
 
-This appears if the artifact you built doesn’t exist. Please make sure the name you specified is correct and place the jar correctly.
+Build passed, but Fabric Loader cannot resolve dependencies. This may happen when executing the `:runClient` Gradle task. Maybe the ExtraSounds’ `build.gradle` is corrupt, or SoundCategories project doesn’t exist. Please sync your project with the remote. If you cannot get solved, please make an issue and share the error message.
 
 ----
 
