@@ -126,3 +126,12 @@ Build passed, but Fabric Loader cannot resolve dependencies. This may happen whe
 > (FabricLoader/Mixin) Mixin apply for mod soundcategories failed soundcategories.mixins.json:GameOptionsMixin from mod soundcategories -> net.minecraft.client.option.GameOptions: org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException @Shadow field field_1916 was not located in the target class net.minecraft.client.option.GameOptions. Using refmap soundcategories-refmap.json
 
 Build passed, but Minecraft has crashed. This is because you use the incompatible version of SoundCategories. Please [try to build ExtraSounds](#build-extrasounds-project) again.
+
+----
+
+> (FabricLoader/Metadata) Mod &ast;&ast;&ast; uses the version <span>$</span>{version} which isn't compatible with Loader's extended semantic version format (Could not parse version number component '<span>$</span>{version}'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version<br>
+> ...<br>
+> (FabricLoader/Mixin) Mixin prepare for mod &ast;&ast;&ast; failed preparing &ast;&ast;&ast; in &ast;&ast;&ast;.mixins.json: org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException The specified mixin 'some.mods.Class' was not found<br>
+> (FabricLoader) A mod crashed on startup!
+
+Build passed, but Fabric Loader cannot obtain the Mod Metadata. This is because you use the jar that does not contain required metadata, such as `sources.jar`. Please make sure you use the compiled artifact instead of sources binary.
