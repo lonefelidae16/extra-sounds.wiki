@@ -6,7 +6,17 @@ Any disadvantages along this guide are due to @lonefelidae16.
 
 **Please do not do anything that will inconvenience the original author!**
 
-----
+# For Non Developers
+
+This guide is written for those with great knowledge of the JDK and Gradle.
+
+If you are not a Developer and are comfortable with obtaining third-party builds, they are available at the link below.
+
+But beware, you use it entirely at your own risk!
+
+https://artifactory.kow08absty.com/ui/native/fabricmc/dev/stashy/extra-sounds/
+
+# Guide to Build
 
 Let’s get started to build ExtraSounds and SoundCategories on your own.
 
@@ -20,7 +30,7 @@ ExtraSounds now includes SoundCategories using git-submodule feature. If your cl
 
 ---/---/---/---/---/---/---/---/---/---/---/---
 
-# Environments and Requirements
+## Environments and Requirements
 
 Don’t have JDK? Please prepare before trying to build.
 
@@ -50,11 +60,11 @@ My environment at the time this guide was written was:
 
 This is an example.
 
-# Build SoundCategories project
+## Build SoundCategories project
 
 No longer required :)
 
-# Build ExtraSounds project
+## Build ExtraSounds project
 
 Get the source code.
 
@@ -90,7 +100,7 @@ Place this into `mods/` directory of your Minecraft game directory.
 
 Yes, that’s all and ready to launch. Have fun!
 
-# Common errors
+## Common errors
 
 This section describes common errors and their workarounds.
 
@@ -109,7 +119,7 @@ This appears if the Java version is too high for the Gradle compatible version. 
 > Unmet dependency listing:<br>
 > &dash; Mod 'ExtraSounds' (extrasounds) 2.3.1+1.19.4 requires any version of soundcategories, which is missing!
 
-Build passed, but Fabric Loader cannot resolve dependencies. This may happen when executing the `:runClient` Gradle task. Maybe the ExtraSounds’ `build.gradle` is corrupt, or SoundCategories project doesn’t exist. Please sync your project with the remote. If you cannot get solved, please make an issue and share the error message.
+Build passed, but Fabric Loader cannot resolve dependencies. This may happen when executing the `:runClient` Gradle task. Maybe the ExtraSounds’ `build.gradle` is corrupt, or SoundCategories project doesn’t exist. Please sync your project with the remote. If you cannot get solved, please [make an issue](https://github.com/lonefelidae16/extra-sounds/issues/new/choose) and share the error message.
 
 ----
 
