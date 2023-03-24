@@ -119,7 +119,7 @@ This appears if the Java version is too high for the Gradle compatible version. 
 > Unmet dependency listing:<br>
 > &dash; Mod 'ExtraSounds' (extrasounds) 2.3.1+1.19.4 requires any version of soundcategories, which is missing!
 
-Build passed, but Fabric Loader cannot resolve dependencies. This may happen when executing the `:runClient` Gradle task. Maybe the ExtraSounds’ `build.gradle` is corrupt, or SoundCategories project doesn’t exist. Please sync your project with the remote. If you cannot get solved, please [make an issue](https://github.com/lonefelidae16/extra-sounds/issues/new/choose) and share the error message.
+Build passed, but Fabric Loader cannot resolve dependencies. This may happen when executing the `:runClient` Gradle task. Maybe the ExtraSounds’ `build.gradle` is corrupt, or SoundCategories project doesn’t exist. Please sync your project with the remote, then sync the Gradle files on your IDE. If you cannot get solved, please [make an issue](https://github.com/lonefelidae16/extra-sounds/issues/new/choose) and share it with us.
 
 ----
 
