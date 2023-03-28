@@ -14,6 +14,12 @@ If you are not a Developer and are comfortable with obtaining third-party builds
 
 But beware, you use it entirely at your own risk!
 
+GitHub tags:
+
+https://github.com/lonefelidae16/extra-sounds/tags
+
+maven:
+
 https://artifactory.kow08absty.com/ui/native/fabricmc/dev/stashy/extra-sounds/
 
 # Guide to Build
