@@ -24,7 +24,7 @@ If you are not a Developer and are comfortable with obtaining third-party builds
 
 But beware, you use it entirely at your own risk!
 
-GitHub tags:
+GitHub tags; press “…” <sup>(toggle message)</sup> button next to the version to show the commit message:
 
 https://github.com/lonefelidae16/extra-sounds/tags
 
