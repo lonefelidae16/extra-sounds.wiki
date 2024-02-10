@@ -16,9 +16,11 @@ and also two names will be generated together - `item.place.[namespace].[itemId]
 
 * `item.place.[namespace].[itemId]`
   - Plays when ItemStack is placed on Inventory screen using mouse. This sounds’ pitch is always multiplied by 0.9.
+    If not defined, it refers `item.pickup.[namespace].[itemId]`.
 
 * `item.select.[namespace].[itemId]`
   - Plays when Item is selected on Hotbar using mouse wheel or keyboard.
+    If not defined, it refers `item.pickup.[namespace].[itemId]`.
 
 ### Practical example
 
