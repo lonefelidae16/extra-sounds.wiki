@@ -53,7 +53,7 @@ The JSON is compacted, so you might also want to automatically reformat it to be
 ## Sound categories
 For the sake of organization, ExtraSounds adds sound categories for item clicks -
 that is, items that share the same sound just point to the same category.
-All of the categories you can find [here](https://github.com/lonefelidae16/extra-sounds/blob/dev/src/main/resources/assets/extrasounds/sounds.json) starting with item.category.*
+All of the categories you can find [here](https://github.com/lonefelidae16/extra-sounds/blob/dev/src/main/resources/assets/extrasounds/sounds.json) starting with `item.category.*`.
 
 This would make all records play stal when clicked:
 
