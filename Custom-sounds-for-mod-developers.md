@@ -56,7 +56,7 @@ dependencies {
 If you are going to use the project variable for the version, make sure to include it in your `gradle.properties`.
 
 ```properties
-extrasounds_version=2.3.1+1.20.4~lonefelidae16-build.2
+extrasounds_version=2.3.1+1.20.4~lonefelidae16-build.3
 ```
 
 Otherwise, you may include the version explicitly.
@@ -72,7 +72,10 @@ This is the recommended way to do so, especially if the class will be modified i
 as backwards compatibility will be retained, at least to a certain extent.
 
 ```java
+// When your modId specified in fabric.mod.json and item’s namespace are the same:
 public static SoundGenerator fieldName = SoundGenerator.of(item -> { assert item instanceof net.minecraft.item.Item; });
+// When defining item’s namespace explicitly:
+//public static SoundGenerator fieldName = SoundGenerator.of("modid", item -> { assert item instanceof net.minecraft.item.Item; });
 ```
 
 Sound generators essentially receive an instance of an `Item`, which you have to convert to a `SoundDefinition`.
