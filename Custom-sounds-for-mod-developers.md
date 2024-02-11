@@ -61,7 +61,7 @@ extrasounds_version=2.3.1+1.20.4~lonefelidae16-build.3
 
 Otherwise, you may include the version explicitly.
 
-For difference between `modCompileOnly` and `modImplementation`, and other options, please refer [Gradle official docs](https://docs.gradle.org/current/userguide/java_library_plugin.html#sec:java_library_configurations_graph).
+For difference between `modCompileOnly` and `modImplementation`, and other options, please refer to [Gradle official docs](https://docs.gradle.org/current/userguide/java_library_plugin.html#sec:java_library_configurations_graph).
 It’s almost the expected behavior except for the `mod` prefix.
 
 ## Creating a generator
