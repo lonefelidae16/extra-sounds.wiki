@@ -64,7 +64,8 @@ Let’s build. If you have an IDE that supports the Gradle build toolchain, such
 ```sh
 > cd extra-sounds
 > ./gradlew build  # for Linux
-> gradlew build  # for Windows
+> gradlew build  # for Windows Command Prompt
+> .\gradlew.bat build # for Windows Power Shell
 ```
 
 If you are trying to build for the first time, this may take several minutes.
