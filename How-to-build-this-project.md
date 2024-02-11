@@ -53,7 +53,7 @@ Or access your existing clone, and sync it with the remote.
 > git fetch
 > git merge origin/dev
 > git submodule init
-> git submodule udpate
+> git submodule update
 ```
 
 > [!Warning]
