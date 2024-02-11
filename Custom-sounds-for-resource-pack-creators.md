@@ -2,6 +2,17 @@ Original page is [here](https://github.com/stashymane/extra-sounds/wiki/Custom-s
 
 ----
 
+> [!Note]
+> Resource pack structure will be following in general:
+> ```
+> (root)
+>  ├ pack.mcmeta
+>  ├ pack.png (optional)
+>  ├ assets/
+>    ├ extrasounds/
+>      ├ sounds.json  <- edit this!
+> ```
+
 ## Automatically generated sounds
 
 The majority of sounds in this mod are generated automatically based on their classes or properties.
