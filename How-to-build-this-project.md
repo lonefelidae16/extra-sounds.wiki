@@ -72,7 +72,7 @@ If you are trying to build for the first time, this may take several minutes.
 
 > BUILD SUCCESSFUL
 
-This green message appears and you can now obtain the artifact, located at `build/libs/extrasounds-[version]+[MCversion].jar`.
+This green message appears and you can now obtain the artifact, located at `build/libs/extrasounds-[version]+[MCversion]~lonefelidae16-git+[revision].jar`.
 
 Place this into `mods/` directory of your Minecraft game directory.
 
