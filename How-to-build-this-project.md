@@ -56,7 +56,7 @@ Or access your existing clone, and sync it with the remote.
 > git submodule udpate
 ```
 
-> **Warning**
+> [!Warning]
 > SoundCategories project is included as a git-submodule and is empty when you retrieved as an archive (zipball or tarball), so please use git command.
 
 Let’s build. If you have an IDE that supports the Gradle build toolchain, such as IntelliJ IDEA, open the cloned directory and run build. Otherwise, run the command:
