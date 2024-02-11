@@ -12,15 +12,15 @@ and also two names will be generated together - `item.place.[namespace].[itemId]
 ### Difference in sound names
 
 * `item.pickup.[namespace].[itemId]`
-  - Plays very often. If you define this, you will be fine in most cases.
+  - Plays very often. If you define this, it will work well in most cases.
 
 * `item.place.[namespace].[itemId]`
   - Plays when ItemStack is placed on Inventory screen using mouse. This sounds’ pitch is always multiplied by 0.9.
-    If not defined, it refers `item.pickup.[namespace].[itemId]`.
+    If not defined, it refers to `item.pickup.[namespace].[itemId]`.
 
 * `item.select.[namespace].[itemId]`
   - Plays when Item is selected on Hotbar using mouse wheel or keyboard.
-    If not defined, it refers `item.pickup.[namespace].[itemId]`.
+    If not defined, it refers to `item.pickup.[namespace].[itemId]`.
 
 ### Practical example
 
