@@ -1,4 +1,4 @@
-Original page is [here](https://github.com/stashymane/extra-sounds/wiki/Custom-sounds-for-resource-pack-creators).
+Original page is available from [here](https://github.com/stashymane/extra-sounds/wiki/Custom-sounds-for-resource-pack-creators).
 
 ----
 
