@@ -62,6 +62,7 @@ This will create a debug folder containing a `sounds.json`.
 The JSON is compacted, so you might also want to automatically reformat it to be more readable.
 
 ## Sound categories
+
 For the sake of organization, ExtraSounds adds sound categories for item clicks -
 that is, items that share the same sound just point to the same category.
 All of the categories you can find [here](https://github.com/lonefelidae16/extra-sounds/blob/dev/src/main/resources/assets/extrasounds/sounds.json) starting with `item.category.*`.
@@ -77,6 +78,52 @@ This would make all records play stal when clicked:
       {
         "name": "minecraft:music_disc.stal",
         "type": "event"
+      }
+    ],
+    "replace": true
+  }
+}
+```
+
+## Silence is golden
+
+The generated sounds are grouped into some categories, and you can adjust these volumes for each category
+by selecting gear button of ExtraSounds on the “Music & Sounds” screen of Minecraft game options.
+
+If for some reason you wish to mute a specific sound, the following methods can be applied.
+
+This would make all scroll sounds silence for Hotbar, Inventory and Chat log screen:
+
+* 1.20.4-build.2 or later
+
+`sounds.json`
+
+```json
+{
+  "generic.scroll": {
+    "sounds": [
+      {
+        "name": "extrasounds:muted",
+        "type": "event"
+      }
+    ],
+    "replace": true
+  }
+}
+```
+
+* 1.20.4-build.1 or lower
+
+`sounds.json`
+
+```json
+{
+  "generic.scroll": {
+    "sounds": [
+      {
+        "name": "extrasounds:missing",
+        "type": "event",
+        "volume": 0.000001
       }
     ],
     "replace": true
