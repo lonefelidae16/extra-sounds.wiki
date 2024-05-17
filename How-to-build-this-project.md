@@ -4,6 +4,11 @@ Let’s get started to build ExtraSounds and SoundCategories on your own.
 
 ExtraSounds has dependencies of [ARRP](https://github.com/Devan-Kerman/ARRP) and SoundCategories. Paying close attention to these two dependencies is the shortcut to a successful build.
 
+> [!Note]
+> Since 1.20.6-build.1, the dependency of the ARRP project has removed.
+>
+> If there is some inconvenience, or ARRP is ported to the latest version of Minecraft and is seen as more versatile, this dependency may be restored.
+
 ## Environments and Requirements
 
 Don’t have JDK? Please prepare before trying to build.
@@ -70,7 +75,7 @@ Let’s build. If you have an IDE that supports the Gradle build toolchain, such
 
 If you are trying to build for the first time, this may take several minutes.
 
-> BUILD SUCCESSFUL
+> $\color{green}\textsf{BUILD SUCCESSFUL}$
 
 This green message appears and you can now obtain the artifact, located at `build/libs/extrasounds-[version]+[MCversion]~lonefelidae16-git+[revision].jar`.
 
