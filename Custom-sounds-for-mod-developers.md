@@ -65,9 +65,8 @@ For difference between `modCompileOnly` and `modImplementation`, and other optio
 It’s almost the expected behavior except for the `mod` prefix.
 
 ## Creating a generator
-There are two ways to create a generator - you can either create an entire class that extends `SoundGenerator`,
-or just create a static field of it.
-For fields, the `SoundGenerator` class has a helper function `SoundGenerator.of(Function)`, which builds a generator for you.
+To create a generator, you can just create a static field of it.
+The `SoundGenerator` class has a helper function `SoundGenerator.of(Function)`, which builds a generator for you.
 This is the recommended way to do so, especially if the class will be modified in the future,
 as backwards compatibility will be retained, at least to a certain extent.
 
@@ -94,7 +93,5 @@ be it a class or a field. That will automatically be picked up and registered by
     ]
 }
 ```
-
-Of course if you extend the `SoundGenerator` class instead of creating a field you shouldn’t include the `::fieldName` part.
 
 NOTE: IntelliJ will warn that it cannot resolve the field name if you have the Minecraft development extension, you may safely ignore this.
