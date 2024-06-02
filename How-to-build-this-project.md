@@ -61,6 +61,16 @@ Or access your existing clone, and sync it with the remote.
 > git submodule update
 ```
 
+If you want a specific version, let’s check out its tag name.
+
+To build 1.20.4-build.3:
+```sh
+> git fetch
+> git checkout stable/1.20.4-build.3
+> git submodule init
+> git submodule update
+```
+
 > [!Warning]
 > SoundCategories project is included as a git-submodule and is empty when you retrieved as an archive (zipball or tarball), so please use git command.
 
