@@ -45,6 +45,9 @@ No longer required :)
 
 ## Build ExtraSounds project
 
+> [!Warning]
+> SoundCategories project is included as a git-submodule and is empty when you retrieved as an archive (zipball or tarball), so please use git command.
+
 Get the source code.
 
 ```sh
@@ -71,9 +74,6 @@ To build 1.20.4-build.3:
 > git submodule update
 ```
 
-> [!Warning]
-> SoundCategories project is included as a git-submodule and is empty when you retrieved as an archive (zipball or tarball), so please use git command.
-
 Let’s build. If you have an IDE that supports the Gradle build toolchain, such as IntelliJ IDEA, open the cloned directory and run build. Otherwise, run the command:
 
 ```sh
@@ -83,11 +83,12 @@ Let’s build. If you have an IDE that supports the Gradle build toolchain, such
 > .\gradlew.bat build # for Windows Power Shell
 ```
 
-If you are trying to build for the first time, this may take several minutes.
+> [!Note]
+> Since v3, there are too many dependencies and the Gradle build task is taking a long time, so I’m going to prepare coffee. It’s time for a break ☕
 
 > $\color{green}\textsf{BUILD SUCCESSFUL}$
 
-This green message appears and you can now obtain the artifact, located at `build/libs/extrasounds-[version]+[MCversion]~lonefelidae16-git+[revision].jar`.
+This green message appears and you can now obtain the artifact, located at `build/libs/extrasounds-[version]+[revision]~lonefelidae16.jar`.
 
 Place this into `mods/` directory of your Minecraft game directory.
 
