@@ -33,9 +33,11 @@ My environment at the time this guide was written was:
   * Ubuntu Linux 22.04
 * JDK:
   * Oracle Java HotSpot(TM) 64-Bit Server VM (build 21.0.2+13-LTS-58)
-  * OpenJDK 64-Bit Server VM (build 21.0.2+13-Ubuntu-122.04.1)
+  * OpenJDK 64-Bit Server VM (build 21.0.3+9-Ubuntu-1ubuntu122.04.1)
+* Git:
+  * version 2.34.1
 * IDE:
-  * IntelliJ IDEA 2024.1
+  * IntelliJ IDEA 2024.2
 
 This is an example.
 
@@ -97,6 +99,18 @@ Yes, that’s all and ready to launch. Have fun!
 ## Common errors
 
 This section describes common errors and their workarounds.
+
+----
+
+> .../.gradle/loom-cache/remapped_mods/net_fabricmc_yarn_1_21_pre4_1_21_pre4_build_3_v2/net/fabricmc/fabric-api/fabric-game-rule-api-v1/1.0.52+6573ed8c7c/fabric-game-rule-api-v1-1.0.52+6573ed8c7c.jar: The process cannot access the file because it is being used by another process.
+
+This appears when multiple Gradle daemon processes access the file at the same time, such as a Gradle version change during Gradle sync. Try terminating all daemon processes.
+
+For Linux OS:
+
+```sh
+$ kill -9 $(ps a | grep gradle | awk {'print $1'})
+```
 
 ----
 
