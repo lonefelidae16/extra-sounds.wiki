@@ -92,7 +92,7 @@ Let’s build. If you have an IDE that supports the Gradle build toolchain, such
 
 This green message appears and you can now obtain the artifact, located at `build/libs/extrasounds-[version]+[revision]~lonefelidae16.jar`.
 
-Place this into `mods/` directory of your Minecraft game directory.
+Place this into `mods/` directory of your Minecraft game directory. Make sure installing [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) if you want to run on Fabric, or [QSL](https://www.curseforge.com/minecraft/mc-mods/qsl) if you want to run on Quilt, together.
 
 Yes, that’s all and ready to launch. Have fun!
 
