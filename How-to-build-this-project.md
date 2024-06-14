@@ -61,7 +61,7 @@ Or access your existing clone, and sync it with the remote.
 
 ```sh
 > git fetch
-> git merge origin/dev
+> git checkout origin/dev
 > git submodule init
 > git submodule update
 ```
