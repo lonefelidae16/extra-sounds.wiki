@@ -49,14 +49,14 @@ dependencies {
 
     // ExtraSounds
     modImplementation "dev.stashy:extra-sounds:${project.extrasounds_version}"  // with testing and debugging
-    //modCompileOnly "dev.stashy:extra-sounds:${project.extrasounds_version}"  // only use the API, doesn’t enable on dev launch
+    modCompileOnly "dev.stashy.extra-sounds:logics:${project.extrasounds_version}"  // declare API endpoint explicitly
 }
 ```
 
 If you are going to use the project variable for the version, make sure to include it in your `gradle.properties`.
 
 ```properties
-extrasounds_version=2.3.1+1.20.4~lonefelidae16-build.3
+extrasounds_version=3.0.0+1.21~lonefelidae16-build.4
 ```
 
 Otherwise, you may include the version explicitly.
