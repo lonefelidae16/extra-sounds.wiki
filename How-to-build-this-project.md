@@ -72,14 +72,22 @@ No longer required :)
    ```
    </details>
 
-2. The source is almost ready. If you want a specific version, let’s check out its tag name.<br>
-   To build 1.20.4-build.3:
+2. (Optional) Now the latest source is ready. If you want a specific version, let’s check out its tag name.
+
+   Tags can be listed with the following command:
+   ```sh
+   > git tag -l
+   ```
+   Press <kbd>q</kbd> to exit.
+
+   For example, to build 1.20.4-build.3:
    ```sh
    > git fetch
    > git checkout stable/1.20.4-build.3
    > git submodule init
    > git submodule update
    ```
+
 
 3. Okay, let’s build. If you have an IDE that supports the Gradle build toolchain, such as IntelliJ IDEA, open your prepared directory and run build. Otherwise, run the command:
    ```sh
