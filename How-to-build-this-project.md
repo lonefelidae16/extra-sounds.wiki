@@ -1,6 +1,6 @@
 # Guide to Build
 
-Let’s get started to build ExtraSounds and SoundCategories on your own.
+Let’s get started to build ExtraSounds and SoundCategories on your own. With some Terminal knowledge.
 
 ExtraSounds has dependencies of [ARRP](https://github.com/Devan-Kerman/ARRP) and SoundCategories. Paying close attention to these two dependencies is the shortcut to a successful build.
 
@@ -48,42 +48,45 @@ No longer required :)
 ## Build ExtraSounds project
 
 > [!Warning]
-> SoundCategories project is included as a git-submodule and is empty when you retrieved as an archive (zipball or tarball), so please use git command.
+> SoundCategories project is included as a git-submodule and is empty when you retrieved as an archive (zipball or tarball), so please use git functionality.
 
-Get the source code.
+1. Prepare the source code. From here, type in some commands. Open a Command Prompt, PowerShell or Terminal on your OS.
+   <details><summary>I’m new of this fork (Click to expand)...</summary>
+   Welcome here! Let’s clone the entire source.
 
-```sh
-> cd
-> git clone --recursive https://github.com/lonefelidae16/extra-sounds
-```
+   ```sh
+   > cd C:\path\to\your\working\directory
+   > git clone --recursive https://github.com/lonefelidae16/extra-sounds
+   > cd extra-sounds
+   ```
+   </details>
+   <details><summary>I already have a clone (Click to expand)...</summary>
+   Hello again! Commits may be piling up, so access your existing clone and sync it with the remote.
 
-Or access your existing clone, and sync it with the remote.
+   ```sh
+   > cd C:\path\to\your\extra-sounds
+   > git fetch
+   > git checkout origin/dev
+   > git submodule init
+   > git submodule update
+   ```
+   </details>
 
-```sh
-> git fetch
-> git checkout origin/dev
-> git submodule init
-> git submodule update
-```
+2. The source is almost ready. If you want a specific version, let’s check out its tag name.<br>
+   To build 1.20.4-build.3:
+   ```sh
+   > git fetch
+   > git checkout stable/1.20.4-build.3
+   > git submodule init
+   > git submodule update
+   ```
 
-If you want a specific version, let’s check out its tag name.
-
-To build 1.20.4-build.3:
-```sh
-> git fetch
-> git checkout stable/1.20.4-build.3
-> git submodule init
-> git submodule update
-```
-
-Let’s build. If you have an IDE that supports the Gradle build toolchain, such as IntelliJ IDEA, open the cloned directory and run build. Otherwise, run the command:
-
-```sh
-> cd extra-sounds
-> ./gradlew build  # for Linux
-> gradlew build  # for Windows Command Prompt
-> .\gradlew.bat build # for Windows Power Shell
-```
+3. Okay, let’s build. If you have an IDE that supports the Gradle build toolchain, such as IntelliJ IDEA, open your prepared directory and run build. Otherwise, run the command:
+   ```sh
+   > ./gradlew build  # for Linux
+   > gradlew build  # for Windows Command Prompt
+   > .\gradlew.bat build  # for Windows PowerShell
+   ```
 
 > [!Note]
 > Since v3, there are too many dependencies and the Gradle build task is taking a long time, so I’m going to prepare coffee. It’s time for a break ☕
