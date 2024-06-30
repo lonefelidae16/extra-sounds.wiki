@@ -72,7 +72,8 @@ No longer required :)
    ```
    </details>
 
-2. (Optional) Now the latest source is ready. If you want a specific version, let’s check out its tag name.
+2. (Optional) Now the latest source is ready, and you can skip this step.<br>
+   If you want a specific version instead of the latest source, let’s check out its tag name.
 
    Tags can be listed with the following command:
    ```sh
