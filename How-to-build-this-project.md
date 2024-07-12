@@ -47,7 +47,7 @@ No longer required :)
 
 ## Build ExtraSounds project
 
-> [!Warning]
+> [!Important]
 > SoundCategories project is included as a git-submodule and is empty when you retrieved as an archive (zipball or tarball), so please use git functionality.
 
 1. Prepare the source code. From here, type in some commands. Open a Command Prompt, PowerShell or Terminal on your OS.
@@ -60,6 +60,7 @@ No longer required :)
    > cd extra-sounds
    ```
    </details>
+
    <details><summary>I already have a clone (Click to expand)...</summary>
    Hello again! Commits may be piling up, so access your existing clone and sync it with the remote.
 
@@ -71,6 +72,27 @@ No longer required :)
    > git submodule update
    ```
    </details>
+
+> [!Tip]
+> “Oops, I cloned without specifying the `--recursive` option! Should I remove this directory and clone once more?”
+>
+> If this happens, please calm down, and execute the following commands in your extra-sounds directory:
+> ```sh
+> > git submodule init
+> > git submodule update
+> ```
+> These commands are useful to sync the remote repository containing submodules. `init` is needed only for the first time, `update` is required each time after a refs is changed such as `checkout` run.<br>
+> Both commands are written in this wiki when a submodule needs to be updated, but the `init` command can be omitted if already registered. Of course, no matter how many times you run `init`, there are no disadvantages.
+>
+> If you get the following results, you’ve succeeded. Let’s move on to the next step:
+> ```
+> > git submodule init
+> Submodule 'sound-categories' (https://github.com/lonefelidae16/sound-categories.git) registered for path 'sound-categories'
+> 
+> > git submodule update
+> Cloning into 'C:/path/to/your/extra-sounds/sound-categories'...
+> Submodule path 'sound-categories': checked out '(commit hash)'
+> ```
 
 2. (Optional) Now the latest source is ready, and you can skip this step.<br>
    If you want a specific version instead of the latest source, let’s check out its tag name.
@@ -89,6 +111,13 @@ No longer required :)
    > git submodule update
    ```
 
+   To build 1.21-build.4:
+   ```sh
+   > git fetch
+   > git checkout v3/1.21-build.4
+   > git submodule init
+   > git submodule update
+   ```
 
 3. Okay, let’s build. If you have an IDE that supports the Gradle build toolchain, such as IntelliJ IDEA, open your prepared directory and run build. Otherwise, run the command:
    ```sh
