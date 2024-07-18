@@ -78,8 +78,8 @@ public static SoundGenerator fieldName = SoundGenerator.of(item -> { assert item
 ```
 
 Sound generators essentially receive an instance of an `Item`, which you have to convert to a `SoundDefinition`.
-Creating it manually is pretty verbose, so for more simple sounds (single events or sounds that already have categories) [there are some helper functions in the Sounds class provided by ES](https://github.com/lonefelidae16/extra-sounds/blob/dev/src/main/java/dev/stashy/extrasounds/sounds/Sounds.java).
-You may also use the [registered categories](https://github.com/lonefelidae16/extra-sounds/blob/dev/src/main/java/dev/stashy/extrasounds/sounds/Categories.java)
+Creating it manually is pretty verbose, so for more simple sounds (single events or sounds that already have categories) [there are some helper functions in the Sounds class provided by ES](https://github.com/lonefelidae16/extra-sounds/blob/dev/logics/src/main/java/dev/stashy/extrasounds/sounds/Sounds.java).
+You may also use the [registered categories](https://github.com/lonefelidae16/extra-sounds/blob/dev/logics/src/main/java/dev/stashy/extrasounds/sounds/Categories.java)
 so you don’t have to manually create identifiers for categories that are provided by default.
 
 ## Registering your generator
