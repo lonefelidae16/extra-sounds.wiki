@@ -15,9 +15,9 @@ As an example, you can check the [default generator for Vanilla blocks and items
 ExtraSounds autogenerates the JSON file every single time resources are reloaded,
 and you need to make sure your autogenerator can be run at any point after item or block registration.
 
-In addition to that, the autogenerator will only receive item identifiers that are of the same namespace,
-and only one generator can be registered for any given namespace.
-If you override the `minecraft` namespace, the default generator will not run anymore.
+In addition to that, the autogenerator will automatically detect the `id` you have defined in `fabric.mod.json`
+and identify it as the item namespace.
+Please make sure that these namespaces exactly match.
 
 ## Adding ExtraSounds to your project
 The build artifact is hosted on [my personal Maven server](https://artifactory.kow08absty.com/ui/repos/tree/General/fabricmc/dev/stashy/extra-sounds),
@@ -71,10 +71,7 @@ This is the recommended way to do so, especially if the class will be modified i
 as backwards compatibility will be retained, at least to a certain extent.
 
 ```java
-// When your modId specified in fabric.mod.json and item’s namespace are the same:
 public static SoundGenerator fieldName = SoundGenerator.of(item -> { assert item instanceof net.minecraft.item.Item; });
-// When defining item’s namespace explicitly:
-//public static SoundGenerator fieldName = SoundGenerator.of("modid", item -> { assert item instanceof net.minecraft.item.Item; });
 ```
 
 Sound generators essentially receive an instance of an `Item`, which you have to convert to a `SoundDefinition`.
