@@ -13,14 +13,14 @@ ExtraSounds has dependencies of [ARRP](https://github.com/Devan-Kerman/ARRP) and
 
 Don’t have JDK? Please prepare before trying to build.
 
-<details><summary>OpenJDK 21 (Recommended)...</summary>
+<details><summary>OpenJDK 25 (Recommended)...</summary>
 <p><a href="https://www.oracle.com/java/technologies/downloads/">Oracle’s distro</a> | <a href="https://learn.microsoft.com/java/openjdk/download">Microsoft’s distro</a></p>
 
 Or install via package manager in your OS.
 
 ```sh
-$ apt install openjdk-21-jdk  # for Debian-based Linux
-$ yum install java-21-openjdk  # for RedHat-based Linux
+$ apt install openjdk-25-jdk  # for Debian-based Linux
+$ yum install java-25-openjdk  # for RedHat-based Linux
 ```
 </details>
 
@@ -30,14 +30,14 @@ My environment at the time this guide was written was:
 
 * OS:
   * Windows 11
-  * Ubuntu Linux 22.04
+  * Ubuntu Linux 24.04
 * JDK:
-  * Oracle Java HotSpot(TM) 64-Bit Server VM (build 21.0.2+13-LTS-58)
-  * OpenJDK 64-Bit Server VM (build 21.0.3+9-Ubuntu-1ubuntu122.04.1)
+  * Oracle Java HotSpot(TM) 64-Bit Server VM (build 25.0.1+8-LTS-27)
+  * OpenJDK 64-Bit Server VM (build 25.0.1+8-Ubuntu-124.04)
 * Git:
-  * version 2.34.1
+  * version 2.43.0
 * IDE:
-  * IntelliJ IDEA 2024.2
+  * IntelliJ IDEA 2025.3.1
 
 This is an example.
 
