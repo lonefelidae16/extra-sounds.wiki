@@ -9,6 +9,13 @@ ExtraSounds has dependencies of [ARRP](https://github.com/Devan-Kerman/ARRP) and
 >
 > If there is some inconvenience, or ARRP is ported to the latest version of Minecraft and is seen as more versatile, this dependency may be restored.
 
+> [!WARNING]
+> 
+> Minecraft Java Edition has been deobfuscated since version 26.1, and
+> ExtraSounds cannot support 1.x and 26.x simultaneously.
+> 
+> For more information, please check [issue #32](https://github.com/lonefelidae16/extra-sounds/issues/32).
+
 ## Environments and Requirements
 
 Don’t have JDK? Please prepare before trying to build.
@@ -140,6 +147,18 @@ Yes, that’s all and ready to launch. Have fun!
 ## Common errors
 
 This section describes common errors and their workarounds.
+
+----
+
+> &gt; Could not resolve all dependencies for configuration ':mainCompileDependencyResolve'.<br>
+> &nbsp;&nbsp;&gt; A problem occurred configuring project ':logics'.<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&gt; Could not resolve all dependencies for configuration ':logics:mainCompileDependencyResolve'.<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&gt; A problem occurred configuring project ':sound-categories'.<br>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&gt; Failed to setup Minecraft, java.io.IOException: Failed to process jar when running jar processor: fabric-loom:access-widener - Expected official namespace for access widener entry, found: named in mod: soundcategories-mc1_18-module
+
+After building ExtraSounds 3.0.0+1.x, attempting to build 3.0.0+21.6 or later will result in this error. Try removing all es1.x directories under versioned, and all sc1.x directories under sound-categories/versioned.
+
+If this issue still persists, delete all versioned directories and run the command `git reset --hard` on both projects ExtraSounds and SoundCategories.
 
 ----
 
