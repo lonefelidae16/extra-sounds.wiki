@@ -13,6 +13,66 @@ Original page is available from [here](https://github.com/stashymane/extra-sound
 >      ├ sounds.json  <- edit this!
 > ```
 
+## Referencing sound ID follows its model ID
+
+![Availability 3.0.0+26.1](https://img.shields.io/badge/Availability-3.0.0%2B26.1-whitesmoke)
+
+Starting with Minecraft: Java Edition version 1.20.5, NBT tags have been replaced by components,
+and the number of components that can be specified has increased with each subsequent version.
+
+Therefore, in ExtraSounds v3, now first searches for and returns the sound event based on the item model component.
+
+This feature is particularly useful in the following situations:
+* When you’re using a vanilla item ID but have modified only the item model and the name.
+* When there’s a discrepancy between the visual appearance and the sounds defined in ExtraSounds.
+
+### Example: Beef Sandwich
+
+Let’s assume there is an item with the following properties:
+* Item ID: `minecraft:pumpkin_pie`
+* Item model: `vanilla-food-exp:beef_sandwich`
+* Nutrition: 10
+* Saturation: 18
+
+For this item, ExtraSounds v3 first looks for `extrasounds:item.pickup.vanilla-food-exp.beef_sandwich`.
+If this sound event does not exist, then looks for `extrasounds:item.pickup.minecraft.pumpkin_pie`.
+
+To register this sound event using a resource pack, you can now do so using the following sounds.json:
+
+`sounds.json`:
+```json
+{
+  "item.pickup.vanilla-food-exp.beef_sandwich": {
+    "sounds": [
+      {
+        "name": "extrasounds:item.pickup.minecraft.bread",
+        "type": "event"
+      }
+    ]
+  },
+  "item.place.vanilla-food-exp.beef_sandwich": {
+    "sounds": [
+      {
+        "name": "extrasounds:item.place.minecraft.bread",
+        "type": "event"
+      }
+    ]
+  },
+  "item.select.vanilla-food-exp.beef_sandwich": {
+    "sounds": [
+      {
+        "name": "extrasounds:item.select.minecraft.bread",
+        "type": "event"
+      }
+    ]
+  }
+}
+```
+
+The three entries - `pickup`, `place`, and `select` - are required. If you define sound events via a resource pack, the automatically generation feature will not work.
+
+Please refer to the next section for the automatically generation feature and difference in these three sound names.
+
 ## Automatically generated sounds
 
 The majority of sounds in this mod are generated automatically based on their classes or properties.
