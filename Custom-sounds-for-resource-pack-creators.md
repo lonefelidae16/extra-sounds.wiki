@@ -15,7 +15,7 @@ Original page is available from [here](https://github.com/stashymane/extra-sound
 
 ## Referencing sound ID follows its model ID
 
-![Availability 3.0.0+26.1](https://img.shields.io/badge/Availability-3.0.0%2B26.1-whitesmoke)
+![Since 3.0.0+26.1](https://img.shields.io/badge/Since-3.0.0%2B26.1-whitesmoke)
 
 Starting with Minecraft: Java Edition version 1.20.5, NBT tags have been replaced by components,
 and the number of components that can be specified has increased with each subsequent version.
@@ -33,11 +33,12 @@ Let’s assume there is an item with the following properties:
 * Item model: `vanilla-food-exp:beef_sandwich`
 * Nutrition: 10
 * Saturation: 18
+* Craftable with Bread and Steak
 
 For this item, ExtraSounds v3 first looks for `extrasounds:item.pickup.vanilla-food-exp.beef_sandwich`.
 If this sound event does not exist, then looks for `extrasounds:item.pickup.minecraft.pumpkin_pie`.
 
-To register this sound event using a resource pack, you can now do so using the following sounds.json:
+To use a resource pack to modify this sound to the same one as `minecraft:bread`, you can use the following `sounds.json` file.
 
 `sounds.json`:
 ```json
