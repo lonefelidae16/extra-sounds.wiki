@@ -156,7 +156,7 @@ This section describes common errors and their workarounds.
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&gt; A problem occurred configuring project ':sound-categories'.<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&gt; Failed to setup Minecraft, java.io.IOException: Failed to process jar when running jar processor: fabric-loom:access-widener - Expected official namespace for access widener entry, found: named in mod: soundcategories-mc1_18-module
 
-After building ExtraSounds 3.0.0+1.x, attempting to build 3.0.0+21.6 or later will result in this error. Try removing all es1.x directories under versioned, and all sc1.x directories under sound-categories/versioned.
+After building ExtraSounds 3.0.0+1.x, attempting to build 3.0.0+26.1 or later will result in this error. Try removing all `es1.x` directories under `versioned`, and all `sc1.x` directories under `sound-categories/versioned`.
 
 If this issue still persists, delete all versioned directories and run the command `git reset --hard` on both projects ExtraSounds and SoundCategories.
 
