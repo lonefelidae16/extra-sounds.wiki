@@ -1,6 +1,6 @@
 **Heads Up!**
 
-This is an _**UNOFFICIAL**_ port by @lonefelidae16 of [ExtraSounds](https://github.com/stashymane/extra-sounds) and [SoundCategories](https://github.com/stashingco/sound-categories).
+This is a port by @lonefelidae16 of [ExtraSounds](https://github.com/stashymane/extra-sounds) and [SoundCategories](https://github.com/stashingco/sound-categories).
 
 Any disadvantages along this guide are due to @lonefelidae16.
 
@@ -10,13 +10,9 @@ Any disadvantages along this guide are due to @lonefelidae16.
 
 * [[The content of “Guide to build” has been moved|How-to-build-this-project]].
 
-# ResourcePack editor is currently developing
+# Published on Modrinth
 
-Edit your ResourcePack visually and preview how the sound will play.
-
-Please check it out if you interested in.
-
-https://www.kow08absty.com/extrasounds/respack-editor/
+[ExtraSounds v3](https://modrinth.com/mod/extrasounds-v3) is available.
 
 # Pre-built jars are available
 
